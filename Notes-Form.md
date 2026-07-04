@@ -4,7 +4,7 @@ Unlike the specimen description, which provides a general overview, observation 
 
 A specimen may accumulate many observation notes over time, creating a chronological record of its study and interpretation.
 
-# Existing Observation Notes
+## Existing Observation Notes
 
 The panel at the top of the page lists all observation notes currently associated with the specimen.
 
@@ -14,7 +14,7 @@ If no notes have been recorded, the page will display:
 
 Each observation is stored as a separate record, allowing the history of the specimen's study to be preserved.
 
-# Adding an Observation
+## Adding an Observation
 
 Complete the fields below to record a new observation.
 
@@ -22,7 +22,7 @@ Each observation should represent a single event, investigation or idea rather t
 
 Once complete, select **Add observation** to save the note.
 
-# Field Reference
+## Field Reference
 
 | Field                | Purpose                                                                                                                                                               |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Once complete, select **Add observation** to save the note.
 | **Notes**            | Records the observation itself. This may include descriptions, hypotheses, interpretations, references, questions or future work.                                     |
 | **Add observation**  | Saves the observation and associates it with the current specimen.                                                                                                    |
 
-# Suggested Observation Types
+## Suggested Observation Types
 
 Examples of useful observation categories include:
 
@@ -53,7 +53,7 @@ Examples of useful observation categories include:
 
 The available observation types may be customised to suit your own collection and workflow.
 
-# Best Practices
+## Best Practices
 
 - Record observations as they occur rather than relying on memory
 - Keep each note focused on a single observation or activity
@@ -63,7 +63,7 @@ The available observation types may be customised to suit your own collection an
 - Use the observation date to preserve the chronology of your work
 - Link observations to wider research projects whenever appropriate
 
-# Why Record Observation Notes?
+## Why Record Observation Notes?
 
 Scientific understanding develops through repeated observation.
 
