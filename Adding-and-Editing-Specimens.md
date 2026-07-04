@@ -5,7 +5,6 @@ The **Add Specimen** form captures the core descriptive information for a fossil
 | **Collection code**          | A unique identifier for the specimen within the collection (for example `FT-000001`). Used for referencing specimens in documentation, labels and searches.                                      |
 | **Title**                    | A short descriptive title for the specimen. Typically the primary name used when browsing the collection (e.g. *Polished Madagascan Ammonite*).                                                  |
 | **Common name**              | A plain-language name for the specimen where appropriate (e.g. *Ammonite*, *Trilobite*, *Petrified Wood*). Useful when the taxonomic identification is unfamiliar or uncertain.                  |
-| **Taxonomic identification** | Selects the specimen's scientific identification from the maintained taxonomy reference data. May remain "Not recorded" until the specimen has been identified.                                  |
 | **Geological age / period**  | Associates the specimen with a predefined geological age or period (for example *Jurassic*, *Ordovician* or *Oxford Clay Formation* age entry as appropriate to the maintained reference data).  |
 | **Formation or locality**    | Selects the geological formation, locality or collecting location from the maintained reference data to record where the specimen originated.                                                    |
 | **Country / region**         | Records the country or broader geographic region from which the specimen originates. Intended primarily for display and searching rather than detailed provenance.                               |
@@ -19,4 +18,4 @@ The **Add Specimen** form captures the core descriptive information for a fossil
 
 - Several fields use predefined reference data to promote consistency across the collection
 - Fields shown as **Not recorded** are optional and can be completed later as additional information becomes available
-- More specialised information (images, acquisition details, measurements, documents and observation notes) is recorded through dedicated sections after the specimen has been created
+- More specialised information (taxonomy, images, acquisition details, measurements, documents and observation notes) is recorded through dedicated sections after the specimen has been created
