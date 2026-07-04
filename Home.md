@@ -17,12 +17,12 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Specimens
 
-- [Add/Edit Specimen Form](Add-Edit-Specimen-Form)
+- [Adding and Editing Specimens](Adding-And-Editing-Specimens)
 - [Searching the Collection](Searching-the-Collection)
 
 ## Taxonomy
 
-- [Managing Taxonomic Reference Data](Taxonomy-Form)
+- [Managing Taxonomic Reference Data](Managing-Taxonomic-Reference-Data)
 
 ## Provenance
 
