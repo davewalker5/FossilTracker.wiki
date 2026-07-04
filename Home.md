@@ -22,8 +22,7 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Taxonomy
 
-- [Taxonomy Form](Taxonomy-Form)
-- [Managing Taxonomic Reference Data](Taxonomic-Reference-Data)
+- [Managing Taxonomic Reference Data](Taxonomic-Form)
 
 ## Provenance
 
