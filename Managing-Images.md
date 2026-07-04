@@ -14,6 +14,8 @@ If no images have been uploaded, the page will display:
 
 As images are added, this section provides access to each image together with its associated metadata.
 
+Select **Edit details** below an existing image to load its metadata into the image form. The stored image file is preserved while the image type, caption, photographer, date taken, licence and notes can be updated.
+
 ## Uploading an Image
 
 Select **Upload** and choose an image from your computer.
