@@ -26,7 +26,7 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Provenance
 
-- [Provenance Form](Provenance-Form)
+- [Provenance](Provenance)
 
 ## Measurements
 
