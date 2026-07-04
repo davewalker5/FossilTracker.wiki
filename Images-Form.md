@@ -4,7 +4,7 @@ Images provide a visual record of a specimen's appearance, preservation and cond
 
 Multiple images can be attached to a single specimen, allowing a comprehensive photographic record to be built over time.
 
-# Existing Images
+## Existing Images
 
 The panel at the top of the page lists all images currently associated with the specimen.
 
@@ -14,7 +14,7 @@ If no images have been uploaded, the page will display:
 
 As images are added, this section provides access to each image together with its associated metadata.
 
-# Uploading an Image
+## Uploading an Image
 
 Select **Upload** and choose an image from your computer.
 
@@ -29,7 +29,7 @@ Individual files may be up to **200 MB** in size.
 
 Once uploaded, complete the image metadata before selecting **Add image**.
 
-# Field Reference
+## Field Reference
 
 | Field | Purpose |
 |--------|---------|
@@ -43,7 +43,7 @@ Once uploaded, complete the image metadata before selecting **Add image**.
 | **Image notes** | Optional notes describing the image, photographic technique, lighting, magnification or features of interest. |
 | **Add image** | Saves the uploaded image and its metadata, associating it with the current specimen. |
 
-# Suggested Image Types
+## Suggested Image Types
 
 Examples of useful image categories include:
 
@@ -65,7 +65,7 @@ Examples of useful image categories include:
 
 The available image types may be customised to suit the needs of your collection.
 
-# Best Practices
+## Best Practices
 
 - Photograph specimens against a clean, uncluttered background.
 - Capture multiple views rather than relying on a single image.
@@ -75,7 +75,7 @@ The available image types may be customised to suit the needs of your collection
 - Record the photographer and date taken whenever known.
 - Preserve original image files where possible.
 
-# Why Record Images?
+## Why Record Images?
 
 Images are an important part of the scientific record.
 
