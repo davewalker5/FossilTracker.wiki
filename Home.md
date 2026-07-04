@@ -22,7 +22,7 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Taxonomy
 
-- [Managing Taxonomic Reference Data](Taxonomic-Form)
+- [Managing Taxonomic Reference Data](Taxonomy-Form)
 
 ## Provenance
 
@@ -92,15 +92,3 @@ Collections evolve.
 As specimens are researched, identifications become more precise, measurements become more complete and additional supporting material can be added.
 
 The database is intended to grow alongside your understanding.
-
----
-
-# Version History
-
-Release notes for each version of Fossil Tracker can be found in the GitHub Releases section.
-
----
-
-# Contributing
-
-Fossil Tracker is currently a personal project, but suggestions, bug reports and feature requests are always welcome.
