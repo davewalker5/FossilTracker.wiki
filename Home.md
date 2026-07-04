@@ -17,7 +17,7 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Specimens
 
-- [Add/Edit Specimen Form](Add-Specimen-Form)
+- [Add/Edit Specimen Form](Add-Edit-Specimen-Form)
 - [Searching the Collection](Searching-the-Collection)
 
 ## Taxonomy
@@ -25,33 +25,26 @@ The application is intended to support an evolving collection. Records can begin
 - [Taxonomy Form](Taxonomy-Form)
 - [Managing Taxonomic Reference Data](Taxonomic-Reference-Data)
 
-## Geological Context
-
-- [Geological Ages](Geological-Ages)
-- [Localities](Localities)
-- [Preparation Types](Preparation-Types)
-- [Measurement Types](Measurement-Types)
-
 ## Provenance
 
 - [Provenance Form](Provenance-Form)
 
 ## Measurements
 
-- [Recording Measurements](Measurements)
+- [Recording Measurements](Measurements-Form)
 
 ## Images and Documents
 
-- [Managing Images](Images)
-- [Managing Documents](Documents)
+- [Managing Images](Images-Form)
+- [Managing Documents](Documents-Form)
 
 ## Notes
 
-- [Observation Notes](Observation-Notes)
+- [Observation Notes](Notes-Form)
 
 ## Related Information
 
-- [Related Links](Related-Links)
+- [Related Links](Related-Links-Form)
 
 ---
 
