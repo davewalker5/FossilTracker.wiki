@@ -30,7 +30,7 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Measurements
 
-- [Recording Measurements](Measurements-Form)
+- [Recording Measurements](Recording-Measurements)
 
 ## Images and Documents
 
