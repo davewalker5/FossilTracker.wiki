@@ -13,6 +13,18 @@ Rather than simply recording "what" a specimen is, Fossil Tracker aims to docume
 
 The application is intended to support an evolving collection. Records can begin with only a few known facts and be expanded over time as specimens are researched and understood more fully.
 
+
+## Design Philosophy
+
+Fossil Tracker is built around a few simple principles.
+
+- **Record what you know.** A specimen can be added before every detail is known
+- **Preserve evidence.** Images, documents and observations are just as important as structured data
+- **Use consistent terminology.** Controlled reference data keeps the collection searchable and maintainable
+- **Allow knowledge to evolve.** Taxonomic identifications, provenance and observations can all be refined over time
+
+The aim is not to reproduce a full museum collections management system, but to provide a lightweight, well-structured catalogue for personal collections.
+
 # User Guide
 
 ## Specimens
