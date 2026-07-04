@@ -1,16 +1,14 @@
-The **Taxonomy** form records one or more scientific identifications for a specimen. Identifications may range from a broad assignment (for example, *Animalia → Mollusca → Cephalopoda*) to a complete species-level identification.
+The **Taxonomy** form records the current scientific identification for a specimen. Identifications may range from a broad assignment (for example, *Animalia → Mollusca → Cephalopoda*) to a complete species-level identification.
 
 Taxonomic understanding often improves over time. It is therefore perfectly acceptable—and encouraged—to record the best identification currently available rather than waiting until every level is known.
 
-## Taxonomy History
+## Current Taxonomy
 
-The table at the top of the page lists all taxonomy records associated with the specimen.
+Each specimen can have one taxonomy record.
 
-This allows the identification history of a specimen to be preserved. For example, a specimen may initially be identified only as an ammonoid, later assigned to a genus, and finally identified to species. Earlier identifications can be retained as part of the specimen's history if desired.
+Select a specimen to load its current taxonomy record for editing.
 
-Selecting an existing taxonomy record loads it for editing.
-
-Selecting **New taxonomy** creates a new identification record.
+If the selected specimen has no taxonomy record yet, completing the form and selecting **Save taxonomy** creates one for that specimen.
 
 ## Field Reference
 
@@ -102,4 +100,3 @@ Confidence may be revised as further evidence becomes available.
 - Explain uncertainties in the identification notes
 - Record references, field guides or papers used during identification
 - Update the taxonomy as your understanding improves
-- Use additional taxonomy records if you wish to preserve a history of changing identifications
