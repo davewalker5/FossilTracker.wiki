@@ -39,7 +39,7 @@ The application is intended to support an evolving collection. Records can begin
 
 ## Notes
 
-- [Observation Notes](Notes-Form)
+- [Observation Notes](Observation-Notes)
 
 ## Related Information
 
