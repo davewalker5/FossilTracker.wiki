@@ -27,14 +27,13 @@ Supported image formats include:
 
 Individual files may be up to **200 MB** in size.
 
-Once uploaded, complete the image metadata before selecting **Add image**.
+Once uploaded, complete the image metadata before selecting **Add image**. The stored image path is managed automatically.
 
 ## Field Reference
 
 | Field | Purpose |
 |--------|---------|
 | **Upload image** | Selects and uploads an image file from your computer. |
-| **Image path** | Displays the stored location or filename of the uploaded image. This is populated automatically after a successful upload. |
 | **Image type** | Classifies the image (for example Overall View, Close-up, Aperture, Cross Section, Label, Locality, Preparation Stage or Microscope Image). |
 | **Caption** | A short descriptive caption displayed alongside the image. |
 | **Photographer** | Records who took the photograph. This may be yourself or another individual where appropriate. |
