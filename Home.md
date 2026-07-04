@@ -35,7 +35,7 @@ The application is intended to support an evolving collection. Records can begin
 ## Images and Documents
 
 - [Managing Images](Managing-Images)
-- [Managing Documents](ManagingDocuments)
+- [Managing Documents](Managing-Documents)
 
 ## Notes
 
