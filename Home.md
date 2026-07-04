@@ -34,7 +34,7 @@ The aim is not to reproduce a full museum collections management system, but to 
 
 ## Taxonomy
 
-- [Managing Taxonomic Reference Data](Managing-Taxonomic-Reference-Data)
+- [Managing Taxonomy](Managing-Taxonomic-Reference-Data)
 
 ## Provenance
 
@@ -65,7 +65,6 @@ Several parts of Fossil Tracker use controlled reference data to encourage consi
 
 Reference data currently includes:
 
-- Taxonomy
 - Geological ages
 - Localities
 - Preparation types
