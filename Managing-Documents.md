@@ -38,7 +38,7 @@ To edit an existing document, select **Edit** beside the document row. The form 
 
 ## Suggested Document Types
 
-The document type list contains:
+The document type list can be maintained through **Reference Data → Document types**. The default list contains:
 
 - Acquisition Receipt
 - Certificate of Authenticity
