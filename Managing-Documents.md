@@ -6,51 +6,57 @@ Each uploaded document becomes part of the specimen's permanent record and can b
 
 ## Existing Documents
 
-The panel at the top of the page lists all documents currently associated with the specimen.
+The panel at the top of the page lists all documents currently associated with the specimen in a table.
 
 If no documents have yet been uploaded, the page will display:
 
 > No documents recorded.
 
-As documents are added, this section provides access to the uploaded files together with their associated metadata.
+As documents are added, this section shows the stored file name, title and document type, with controls to edit or delete each document.
 
 ## Uploading a Document
 
-Select **Upload** and choose the document to be attached to the specimen.
+Select **Upload document** and choose the document to be attached to the specimen.
 
 Individual files may be up to **200 MB** in size.
 
 Once uploaded, complete the accompanying metadata before selecting **Add document**.
+
+To edit an existing document, select **Edit** beside the document row. The form will be populated with the existing metadata and the upload control will be hidden. Saving the form updates the document details without replacing the file.
 
 ## Field Reference
 
 | Field               | Purpose                                                                                                                                        |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Upload document** | Selects and uploads a document file from your computer.                                                                                        |
-| **Document path**   | Displays the stored location or filename of the uploaded document. This is populated automatically following a successful upload.              |
-| **Document type**   | Records the type or category of document (for example Invoice, Certificate, Field Notes, Publication, Identification Notes or Correspondence). |
+| **Document type**   | Records the type or category of document from the controlled list.                                                                             |
 | **Title**           | A short descriptive title used when displaying the document within the collection.                                                             |
 | **Document notes**  | Optional notes describing the document, its contents or its significance to the specimen.                                                      |
 | **Add document**    | Saves the uploaded document and its metadata, associating it with the current specimen.                                                        |
+| **Save document details** | Updates the metadata for an existing document.                                                                                          |
+| **Delete**          | Removes the document record and deletes the uploaded file from the managed documents folder.                                                   |
 
 ## Suggested Document Types
 
-Examples of useful supporting documents include:
+The document type list contains:
 
-- Purchase invoices
-- Certificates of authenticity
-- Export or import permits
-- Collection permits
-- Dealer descriptions
-- Auction listings
-- Identification reports
-- Scientific papers
-- Museum correspondence
-- Personal field notes
-- Locality maps
-- Preparation reports
-
-The exact document types are left to the collector and may evolve as the collection grows.
+- Acquisition Receipt
+- Certificate of Authenticity
+- Provenance Document
+- Collection Label
+- Dealer Information
+- Locality Information
+- Geological Reference
+- Identification Notes
+- Scientific Paper
+- Book Extract
+- Preparation Record
+- Export / Permit
+- Appraisal / Valuation
+- Exhibition Record
+- Correspondence
+- Field Notes
+- Other
 
 ## Best Practices
 
