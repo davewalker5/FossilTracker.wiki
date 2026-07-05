@@ -36,28 +36,6 @@ To edit an existing document, select **Edit** beside the document row. The form 
 | **Save document details** | Updates the metadata for an existing document.                                                                                          |
 | **Delete**          | Removes the document record and deletes the uploaded file from the managed documents folder.                                                   |
 
-## Suggested Document Types
-
-The document type list can be maintained through **Reference Data → Document types**. The default list contains:
-
-- Acquisition Receipt
-- Certificate of Authenticity
-- Provenance Document
-- Collection Label
-- Dealer Information
-- Locality Information
-- Geological Reference
-- Identification Notes
-- Scientific Paper
-- Book Extract
-- Preparation Record
-- Export / Permit
-- Appraisal / Valuation
-- Exhibition Record
-- Correspondence
-- Field Notes
-- Other
-
 ## Best Practices
 
 - Give documents clear, descriptive titles.
