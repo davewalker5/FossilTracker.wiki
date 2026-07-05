@@ -6,7 +6,7 @@ A specimen may have as many related links as required.
 
 ## Existing Related Links
 
-The panel at the top of the page lists all web links currently associated with the specimen.
+The panel at the top of the page lists all web links currently associated with the specimen in a table. The table shows the link, title and description, with edit and delete controls for each row.
 
 If no links have been added, the page will display:
 
@@ -16,17 +16,23 @@ Each link is stored as an individual record.
 
 ## Adding a Related Link
 
-Enter the full URL of the resource you wish to associate with the specimen and select **Add link**.
+Enter a title, the full URL of the resource you wish to associate with the specimen, and an optional short description, then select **Save link**.
 
-The application stores the URL as part of the specimen record, allowing it to be accessed later without needing to search for the resource again.
+To edit an existing link, select the edit icon beside its row. The form will be populated with the existing details. Saving the form updates that link instead of creating a new one.
+
+The application stores the link details as part of the specimen record, allowing the resource to be accessed later without needing to search for it again.
 
 ## Field Reference
 
 | Field | Purpose |
 |--------|---------|
 | **Specimen** | Selects the specimen whose related links are being viewed or edited. |
+| **Link** | Shows the saved URL as a clickable link in the table. |
+| **Title** | Records a short label for the resource. |
 | **URL** | Records the complete web address of an external resource associated with the specimen. |
-| **Add link** | Saves the URL and associates it with the selected specimen. |
+| **Description** | Records a short free-text note about the resource or why it is relevant. |
+| **Save link** | Adds a new link or updates the link currently being edited. |
+| **Delete** | Removes a saved related link from the selected specimen. |
 
 ## Examples of Useful Links
 
