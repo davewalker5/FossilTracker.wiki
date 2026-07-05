@@ -1,11 +1,12 @@
 ## Environment Variables
 
-The following environment variables control where the database and uploaded images and documents are stored:
+The following environment variables control where the database, uploaded files and exports are stored:
 
 | Variable                 | Default                       | Description                                     |
 | ------------------------ | ----------------------------- | ----------------------------------------------- |
 | FOSSIL_TRACKER_DB        | _data/fossil_tracker.sqlite3_ | Path to the SQLite database file                |
 | FOSSIL_TRACKER_DOCUMENTS | _data/documents_              | Path to the folder where documents are uploaded |
+| FOSSIL_TRACKER_EXPORT    | _data/exports_                | Path to the folder where JSON exports are saved |
 | FOSSIL_TRACKER_IMAGES    | _data/images_                 | Path to the folder where images are uploaded    |
 
 If required, these should be set before running the Streamlit application.
@@ -36,7 +37,7 @@ fossil-tracker init-db
 Launch the web interface for managing your fossil collection:
 
 ```bash
-streamlit run src/fossil_tracker/app.py
+streamlit run src/streamlit_app.py
 ```
 
 Once started, Streamlit will display the local URL where the application is available.
