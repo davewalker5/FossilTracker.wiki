@@ -6,7 +6,7 @@ The following environment variables control where the database, uploaded files a
 | ------------------------ | ----------------------- | ----------------------------------------------- |
 | FOSSIL_TRACKER_DB        | _data/fossiltracker.db_ | Path to the SQLite database file                |
 | FOSSIL_TRACKER_DOCUMENTS | _data/documents_        | Path to the folder where documents are uploaded |
-| FOSSIL_TRACKER_EXPORT    | _data/exports_          | Path to the folder where JSON exports are saved |
+| FOSSIL_TRACKER_EXPORT    | _data/export_           | Path to the folder where JSON exports are saved |
 | FOSSIL_TRACKER_IMAGES    | _data/images_           | Path to the folder where images are uploaded    |
 
 If required, these should be set before running the Streamlit application.
