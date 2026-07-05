@@ -57,8 +57,6 @@ The aim is not to reproduce a full museum collections management system, but to 
 
 - [Related Links](Related-Links-Form)
 
----
-
 # Reference Data
 
 Several parts of Fossil Tracker use controlled reference data to encourage consistency across the collection.
@@ -69,5 +67,7 @@ Reference data currently includes:
 - Localities
 - Preparation types
 - Measurement types
+- Image types
+- Document types
 
 These can all be maintained through the **Reference Data** section of the application.
