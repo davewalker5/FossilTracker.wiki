@@ -36,35 +36,13 @@ Once uploaded, complete the image metadata before selecting **Add image**. The s
 | Field | Purpose |
 |--------|---------|
 | **Upload image** | Selects and uploads an image file from your computer. |
-| **Image type** | Classifies the image (for example Overall View, Close-up, Aperture, Cross Section, Label, Locality, Preparation Stage or Microscope Image). |
+| **Image type** | Classifies the image using the controlled list maintained in Reference Data. |
 | **Caption** | A short descriptive caption displayed alongside the image. |
 | **Photographer** | Records who took the photograph. This may be yourself or another individual where appropriate. |
 | **Date taken** | Records when the photograph was taken. This may differ from the upload date and helps document the specimen through time. |
 | **Licence** | Records the copyright or licence associated with the image (for example Copyright © David Walker, CC BY 4.0 or Public Domain). |
 | **Image notes** | Optional notes describing the image, photographic technique, lighting, magnification or features of interest. |
 | **Add image** | Saves the uploaded image and its metadata, associating it with the current specimen. |
-
-## Suggested Image Types
-
-Examples of useful image categories include:
-
-- Overall specimen
-- Front view
-- Rear view
-- Side view
-- Aperture
-- Cross section
-- Close-up detail
-- Surface ornament
-- Suture pattern
-- Label
-- Locality photograph
-- In situ photograph
-- Preparation stage
-- Microscope image
-- UV image
-
-The available image types may be customised to suit the needs of your collection.
 
 ## Best Practices
 
