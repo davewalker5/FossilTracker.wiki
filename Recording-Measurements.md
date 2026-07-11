@@ -44,7 +44,7 @@ These pages complement, rather than replace, the general Measurements page.
 
 ### Ammonite Measurements
 
-<img src="https://github.com/davewalker5/MolecularClockSimulation/blob/main/src/fossil_tracker/assets/images/ammonite-measurements.png" width="100%">
+<img src="https://github.com/davewalker5/FossilTracker/blob/main/src/fossil_tracker/assets/images/ammonite-measurements.png" width="100%">
 
 The **Ammonite Measurements** page provides:
 
@@ -63,7 +63,7 @@ From these measurements Fossil Tracker automatically calculates:
 
 ### Orthocone Measurements
 
-<img src="https://github.com/davewalker5/MolecularClockSimulation/blob/main/src/fossil_tracker/assets/images/orthocone-measurements.png" width="100%">
+<img src="https://github.com/davewalker5/FossilTracker/blob/main/src/fossil_tracker/assets/images/orthocone-measurements.png" width="100%">
 
 The **Orthocone Measurements** page provides:
 
