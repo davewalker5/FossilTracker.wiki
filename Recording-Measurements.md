@@ -1,80 +1,153 @@
-The **Measurements** page records quantitative measurements for a specimen.
+# Recording Measurements
 
-Measurements provide objective data describing the specimen's size, proportions and physical characteristics. Recording measurements using predefined measurement types ensures consistency across the collection and enables meaningful searching, comparison and analysis.
+The **Measurements** section records the physical dimensions of a specimen.
 
-A specimen may have as many measurements as required.
+Measurements provide objective, repeatable information describing a specimen's size, proportions and morphology. They complement photographs, notes and taxonomic identification, allowing specimens to be compared consistently across the collection.
 
-## Existing Measurements
+Fossil Tracker supports two complementary approaches:
 
-The panel at the top of the page lists all measurements currently recorded for the specimen.
+- **General measurements** for recording any measurable characteristic.
+- **Taxon-specific measurement pages** for fossil groups that have recognised standard morphometric measurements.
 
-If no measurements have been recorded, the page will display:
+# General Measurements
+
+The **Measurements** page allows any number of measurements to be recorded against a specimen.
+
+Each measurement consists of:
+
+- a predefined measurement type
+- a numerical value
+
+The unit is determined automatically by the selected measurement type.
+
+For example:
+
+| Measurement | Unit |
+| ----------- | ---- |
+| Length      | mm   |
+| Width       | mm   |
+| Height      | mm   |
+| Diameter    | mm   |
+| Weight      | g    |
+
+Additional measurement types can be created through the **Reference Data → Measurement Types** page.
+
+# Taxon-Specific Measurements
+
+Some fossil groups have widely accepted measurement standards used throughout the palaeontological literature.
+
+For these groups, Fossil Tracker provides dedicated measurement pages that guide the recording process and automatically calculate commonly used morphometric values.
+
+These pages complement, rather than replace, the general Measurements page.
+
+## Currently Supported
+
+### Ammonite Measurements
+
+<img src="https://github.com/davewalker5/MolecularClockSimulation/blob/main/src/fossil_tracker/assets/images/ammonite-measurements.png" width="100%">
+
+The **Ammonite Measurements** page provides:
+
+- An illustrated measurement guide
+- Shell diameter
+- Umbilical diameter
+- Whorl height
+- Whorl width
+
+From these measurements Fossil Tracker automatically calculates:
+
+- Umbilical Ratio (U/D)
+- Relative Whorl Height (Wh/D)
+- Relative Whorl Width (Ww/D)
+- Whorl Shape Ratio (Ww/Wh)
+
+### Orthocone Measurements
+
+<img src="https://github.com/davewalker5/MolecularClockSimulation/blob/main/src/fossil_tracker/assets/images/orthocone-measurements.png" width="100%">
+
+The **Orthocone Measurements** page provides:
+
+- Shell length
+- Maximum diameter
+- Minimum diameter
+- Visible chamber count
+- Average chamber spacing
+- Siphuncle position
+- Siphuncle diameter
+
+It also calculates:
+
+- Expansion angle
+- Taper rate
+- Chambers per centimetre
+
+# Measurement Guides
+
+Each taxon-specific page includes an illustrated measurement guide showing where each measurement should be taken.
+
+These guides are intended as practical reference material while examining specimens and help ensure measurements are recorded consistently.
+
+Because the guides are integrated directly into the recording page, there is no need to consult external diagrams or reference books during data entry.
+
+# Derived Measurements
+
+Many palaeontological descriptions use ratios or calculated values rather than raw dimensions.
+
+Fossil Tracker calculates these automatically wherever possible.
+
+Automatic calculation provides several benefits:
+
+- eliminates repetitive manual calculation
+- reduces transcription errors
+- ensures consistency between specimens
+- records commonly used morphometric values in a reproducible manner
+
+The original measurements remain editable, with derived values updating automatically whenever the measurements change.
+
+# Existing Measurements
+
+The panel at the top of the **Measurements** page lists all measurements currently recorded for the specimen.
+
+If no measurements have been recorded, the page displays:
 
 > No measurements recorded for this specimen.
 
 Each measurement is stored as an individual record.
 
-## Recording a Measurement
+# Recording a General Measurement
 
-Select the appropriate **Measurement type**, enter the measured value and select **Add measurement**.
+Select the appropriate **Measurement Type**, enter the measured value and choose **Add Measurement**.
 
-The unit of measurement is defined by the selected measurement type and is shown alongside its name.
+Only the numerical value is entered, as the unit is defined automatically by the selected measurement type.
 
-For example:
+# Field Reference
 
-- Length (mm)
-- Width (mm)
-- Height (mm)
-- Diameter (mm)
-- Weight (g)
+| Field                | Purpose                                                |
+| -------------------- | ------------------------------------------------------ |
+| **Specimen**         | The specimen being measured.                           |
+| **Measurement Type** | The predefined measurement to record.                  |
+| **Value**            | Numerical measurement value using the predefined unit. |
+| **Add Measurement**  | Saves the measurement against the specimen.            |
 
-Because the unit is predefined, only the numerical value needs to be entered.
+# Best Practices
 
-## Field Reference
-
-| Field | Purpose |
-|--------|---------|
-| **Specimen** | Selects the specimen whose measurements are being viewed or edited. |
-| **Measurement type** | Selects the predefined measurement being recorded. Each measurement type has an associated unit defined in the Reference Data section. |
-| **Value** | Records the measured value using the unit associated with the selected measurement type. Enter only the numeric value; the unit is implied by the measurement type. |
-| **Add measurement** | Saves the measurement and associates it with the selected specimen. |
-
-## Recording Measurements
-
-Measurements should be taken using appropriate measuring equipment and recorded using the units defined by the selected measurement type.
-
-Examples include:
-
-| Measurement | Typical unit |
-|-------------|--------------|
-| Length | mm |
-| Width | mm |
-| Height | mm |
-| Diameter | mm |
-| Aperture height | mm |
-| Aperture width | mm |
-| Weight | g |
-
-Additional measurement types can be created and maintained through the **Reference Data → Measurement Types** page.
-
-## Best Practices
-
-- Measure specimens consistently using the same method each time
-- Record measurements to an appropriate precision based on the measuring instrument
-- Use the predefined measurement type that most closely matches what has been measured
-- Avoid creating duplicate measurement types with different names for the same dimension
-- Re-measure specimens if preparation or restoration changes their dimensions
+- Measure specimens using appropriate equipment.
+- Record measurements using consistent techniques.
+- Use taxon-specific measurement pages where available.
+- Record measurements to an appropriate level of precision.
+- Avoid creating duplicate measurement types with different names.
+- Re-measure specimens if preparation or conservation alters the specimen.
 
 # Why Record Measurements?
 
-Measurements provide objective, repeatable information that complements descriptive observations and photographs.
+Measurements provide objective data that complements photographs, notes and descriptive observations.
 
-Standardised measurements make it possible to:
+Consistently recorded measurements allow specimens to be:
 
-- Compare specimens within the collection.
-- Track changes following preparation or conservation.
-- Support taxonomic identification.
-- Document specimen morphology consistently.
-- Search and filter specimens based on physical characteristics.
+- compared objectively
+- searched by physical dimensions
+- described using recognised morphometric standards
+- monitored following preparation or conservation
+- used to support taxonomic identification
 
-Using predefined measurement types also ensures that similar measurements are recorded consistently throughout the collection, improving the quality and usefulness of the resulting data.
+The addition of taxon-specific measurement pages extends this approach by embedding recognised palaeontological measurement standards directly into Fossil Tracker, helping users collect consistent, reproducible data while documenting their specimens.
