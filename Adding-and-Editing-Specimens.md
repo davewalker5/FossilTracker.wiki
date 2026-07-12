@@ -10,7 +10,6 @@ The **Add Specimen** form captures the core descriptive information for a fossil
 | **Country / region**         | Records the country or broader geographic region from which the specimen originates. Intended primarily for display and searching rather than detailed provenance.                               |
 | **Storage location**         | Records where the specimen is physically stored (drawer, cabinet, shelf, display case etc.) to aid retrieval and collection management.                                                          |
 | **Preparation type**         | Records how the specimen has been prepared (for example unprepared, polished, split, mounted, acid prepared, thin section etc.) using predefined preparation types.                              |
-| **Public record**            | Indicates whether the specimen is intended to appear in any publicly visible catalogue or export. When unchecked, the specimen remains private to the collection database.                       |
 | **Description**              | Free-text description of the specimen. May include notable features, preservation, appearance, observations or any general information that does not naturally belong in more structured fields. |
 | **Add specimen**             | Saves the new specimen to the collection.                                                                                                                                                        |
 
