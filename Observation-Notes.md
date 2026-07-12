@@ -28,7 +28,6 @@ Once complete, select **Add observation** to save the note.
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Observation date** | Records when the observation was made. This may differ from the date the note is entered into the database.                                                           |
 | **Observation type** | Classifies the observation (for example General Observation, Identification, Measurement, Preparation, Research, Conservation or Photography).                        |
-| **Public**           | Indicates whether the observation may be included in public exports or published catalogues. Private observations remain visible only within the collection database. |
 | **Notes**            | Records the observation itself. This may include descriptions, hypotheses, interpretations, references, questions or future work.                                     |
 | **Add observation**  | Saves the observation and associates it with the current specimen.                                                                                                    |
 
